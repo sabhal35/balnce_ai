@@ -1,0 +1,106 @@
+[
+  {
+    "timestamp": "2025-06-03T03:50:58.046Z",
+    "userPrompt": "what to prep when planning for a vacation",
+    "agentReply": "I will break down the user's request into UI blocks.",
+    "suggestedBlocks": [
+      {
+        "type": "CHECKLIST",
+        "title": "Vacation Planning Checklist",
+        "items": [
+          "Decide on the destination",
+          "Set a budget",
+          "Book accommodation",
+          "Plan activities",
+          "Arrange transportation",
+          "Pack essentials",
+          "Check travel documents"
+        ]
+      },
+      {
+        "type": "RESOURCE_CARD",
+        "title": "Resources",
+        "items": [
+          {
+            "name": "Travel Planner Tool",
+            "purpose": "To organize itinerary and bookings",
+            "recommended": "Include emergency contacts"
+          },
+          {
+            "name": "Budgeting App",
+            "purpose": "To track expenses",
+            "recommended": "Allocate funds for each category"
+          },
+          {
+            "name": "Packing Checklist",
+            "purpose": "To ensure you don't forget important items",
+            "recommended": "Pack versatile clothing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-06-03T03:51:14.051Z",
+    "userPrompt": "traveling to asia",
+    "agentReply": "Breaking down the user's request into UI blocks.",
+    "suggestedBlocks": [
+      {
+        "type": "CHECKLIST",
+        "title": "Vacation Planning Checklist",
+        "items": [
+          "Choose destination",
+          "Book flights",
+          "Book accommodation",
+          "Plan activities",
+          "Pack essentials"
+        ]
+      },
+      {
+        "type": "RESOURCE_CARD",
+        "title": "Resources",
+        "items": [
+          {
+            "name": "Travel Guide for Asia",
+            "purpose": "Provides information on attractions, culture, and tips for traveling in Asia",
+            "recommended": "Check visa requirements and local customs before traveling"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-06-03T03:51:52.040Z",
+    "userPrompt": "traveling to middle east",
+    "agentReply": "Breaking down the user's request into UI blocks.",
+    "suggestedBlocks": [
+      {
+        "type": "CHECKLIST",
+        "title": "Checklist for Traveling to Middle East",
+        "items": [
+          "Check visa requirements",
+          "Research local customs and traditions",
+          "Pack appropriate clothing",
+          "Plan itinerary and accommodation",
+          "Check for any travel advisories"
+        ]
+      },
+      {
+        "type": "RESOURCE_CARD",
+        "title": "Resources for Traveling to Middle East",
+        "items": [
+          {
+            "name": "Travel Guide for Middle East",
+            "purpose": "Provides insights on popular destinations, culture, and safety tips",
+            "recommended": "Check for any recent updates"
+          },
+          {
+            "name": "Middle East Map",
+            "purpose": "Helps in planning routes and understanding geographical locations",
+            "recommended": "Download offline maps for convenience"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "timestamp": "2025-06-04T09:29:43.676Z",
+    "userPrompt": "how to get better at valorant",
+    "agentReply": "Breaking down the user's request into UI blocks",
+    "suggestedBlocks": [
+      {
+        "type": "CHECKLIST",
+        "title": "Steps to Get Better at Valorant",
+        "items": [
+          "Practice aim in aim trainers",
+          "Watch professional gameplay for strategies"
+        ]
+      },
+      {
+        "type": "RESOURCE_CARD",
+        "title": "Resources",
+        "items": [
+          {
+            "name": "Aim Trainer Tool",
+            "purpose": "Improves aiming skills",
+            "recommended": "Focus on headshot accuracy"
+          },
+          {
+            "name": "Pro Gameplay Videos",
+            "purpose": "Learn strategies and techniques",
+            "recommended": "Analyze player movements and decision-making"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,43 @@
+[
+  {
+    "timestamp": "2025-06-07T08:25:10.170Z",
+    "userPrompt": "help me start a podcast",
+    "agentReply": "I will break down the user's request into UI blocks.",
+    "suggestedBlocks": [
+      {
+        "type": "CHECKLIST",
+        "title": "Podcast Setup Checklist",
+        "items": [
+          "Define podcast topic and format",
+          "Choose recording equipment",
+          "Select podcast hosting platform",
+          "Create cover art and intro music",
+          "Plan episode content",
+          "Record and edit episodes",
+          "Publish and promote episodes"
+        ]
+      },
+      {
+        "type": "RESOURCE_CARD",
+        "title": "Podcasting Resources",
+        "items": [
+          {
+            "name": "Anchor",
+            "purpose": "Free podcast hosting platform with creation tools",
+            "recommended": "Record interviews using Anchor's remote recording feature"
+          },
+          {
+            "name": "Audacity",
+            "purpose": "Free audio editing software for podcast production",
+            "recommended": "Use Audacity for basic editing and effects"
+          },
+          {
+            "name": "Canva",
+            "purpose": "Graphic design tool for creating cover art",
+            "recommended": "Design eye-catching podcast cover art with Canva"
+          }
+        ]
+      }
+    ]
+  }
+]

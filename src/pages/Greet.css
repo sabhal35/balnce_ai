@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+    background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.34) 0%, rgba(211, 234, 207, 0.45) 100%);
+}
+
+.backdrop {
+    background: linear-gradient(
+            to bottom,
+            #fdfefd 0%,
+            #f7f9f7 25%,
+            #f1f5f1 50%,
+            #ecf3ec 75%,
+            #e6f0e7 100%
+    );
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.backdrop h1 {
+    font-family: 'Montserrat', sans-serif;
+    color: #2d5a27;
+    font-size: 106px;
+    font-weight: 600;
+    line-height: 100%;
+    letter-spacing: 0;
+    margin: 0;
+}
+
+.backdrop h3 {
+    color: #2d5a27;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 50px;
+    font-weight: 600;
+    margin: 20px 0 60px 0;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.buttons button {
+    border-radius: 999px;
+    border: none;
+    color: #2d5a27;
+    background-color: white;
+    width: 350px;
+    height: 85px;
+    font-size: 40px;
+    font-weight: 700;
+    font-family: 'Montserrat', sans-serif;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.buttons button:hover {
+    background-color: #edf5eb;
+    color: #2d5a27;
+}

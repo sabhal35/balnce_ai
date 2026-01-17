@@ -1,0 +1,75 @@
+.top-bar-global {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: var(--top-bar-height, 72px);
+    padding: 0 48px;
+    background-color: #f3f9f4;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    border-bottom: 1px solid #d7e8db;
+    box-sizing: border-box;
+}
+
+.top-bar-left {
+    display: flex;
+    align-items: center;
+}
+
+.top-bar-title {
+    font-size: 2.4rem;
+    font-weight: 800;
+    color: #1e3b25;
+    font-family: 'Inter', sans-serif;
+    letter-spacing: -0.5px;
+    margin: 0;
+}
+
+.top-bar-right {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 48px;
+    height: 100%;
+}
+.top-bar-btn {
+    position: relative;
+    font-family: 'Inter', sans-serif;
+    border: none;
+    outline: none;
+    font-size: 1.5rem;
+    font-weight: 450;
+    color: #1e3b25;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 0;
+    padding-top: 0.5px;
+    transition: color 0.2s ease;
+    background-color: transparent;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.top-bar-btn:hover {
+    color: #89b993;
+    background-color: transparent;
+}
+
+.top-bar-btn::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 2px;
+    width: 100%;
+    background-color: transparent;
+    transition: background-color 0.3s ease;
+}
+
+.top-bar-btn.active::after {
+    background-color: #89b993;
+}
